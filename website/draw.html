@@ -1,0 +1,252 @@
+<html>
+
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        #count {
+            font-weight: 700;
+            font-size: 10em;
+        }
+
+        #winners {
+            display: none;
+            font-weight: 700;
+            font-size: 2em;
+        }
+
+        .mesh-loader {
+            display: none;
+            overflow: hidden;
+            height: 100%;
+            width: 100%;
+        }
+
+        .mesh-loader .circle {
+            width: 25px;
+            height: 25px;
+            position: absolute;
+            background: #03A9F4;
+            border-radius: 50%;
+            margin: -12.5px;
+            -webkit-animation: mesh 3s ease-in-out infinite;
+            animation: mesh 3s ease-in-out infinite -1.5s;
+        }
+
+        .mesh-loader>div .circle:last-child {
+            -webkit-animation-delay: 0s;
+            animation-delay: 0s;
+        }
+
+        .mesh-loader>div {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+        }
+
+        .mesh-loader>div:last-child {
+            -webkit-transform: rotate(90deg);
+            transform: rotate(90deg);
+        }
+
+        @-webkit-keyframes mesh {
+            0% {
+                -webkit-transform-origin: 50% -100%;
+                transform-origin: 50% -100%;
+                -webkit-transform: rotate(0);
+                transform: rotate(0);
+            }
+
+            50% {
+                -webkit-transform-origin: 50% -100%;
+                transform-origin: 50% -100%;
+                -webkit-transform: rotate(360deg);
+                transform: rotate(360deg);
+            }
+
+            50.00001% {
+                -webkit-transform-origin: 50% 200%;
+                transform-origin: 50% 200%;
+                -webkit-transform: rotate(0deg);
+                transform: rotate(0deg);
+            }
+
+            100% {
+                -webkit-transform-origin: 50% 200%;
+                transform-origin: 50% 200%;
+                -webkit-transform: rotate(360deg);
+                transform: rotate(360deg);
+            }
+        }
+
+        @keyframes mesh {
+            0% {
+                -webkit-transform-origin: 50% -100%;
+                transform-origin: 50% -100%;
+                -webkit-transform: rotate(0);
+                transform: rotate(0);
+            }
+
+            50% {
+                -webkit-transform-origin: 50% -100%;
+                transform-origin: 50% -100%;
+                -webkit-transform: rotate(360deg);
+                transform: rotate(360deg);
+            }
+
+            50.00001% {
+                -webkit-transform-origin: 50% 200%;
+                transform-origin: 50% 200%;
+                -webkit-transform: rotate(0deg);
+                transform: rotate(0deg);
+            }
+
+            100% {
+                -webkit-transform-origin: 50% 200%;
+                transform-origin: 50% 200%;
+                -webkit-transform: rotate(360deg);
+                transform: rotate(360deg);
+            }
+        }
+    </style>
+    <script>
+        let api_base_url = "https://api.jepreel710.link/raffle/";   //https://api.jepreel710.link/raffle/       
+
+        document.addEventListener('DOMContentLoaded', function () {
+
+            count();
+
+            let btn = document.getElementById('btndraw');
+            btn.addEventListener("click", sendData);
+
+            function sendData() {
+
+                draw();
+                let x = document.getElementById("loader");
+                x.style.display = "block";
+                window.setInterval(function () {
+                    x.style.display = "none";
+                    document.getElementById("winners").style.display = "block";
+                }, 3000);
+
+            }
+
+        }, false);
+
+        function count() {
+            window.fetch(api_base_url + "count",
+                {
+                    method: 'GET',
+                    mode: 'cors'
+                })
+                .then(function (response) {
+                    return response.text();
+                }).then(function (data) {
+                    console.log(data);
+                    document.getElementById("count").innerHTML = data;
+                })
+                .catch(function (err) {
+                    console.log('Fetch Error :-S', err);
+                    document.getElementById("count").innerHTML = "Error loading count";
+                });
+        }
+
+        function draw() {
+
+            window.fetch(api_base_url + "draw",
+                {
+                    method: 'GET',
+                    mode: 'cors'
+                })
+                .then(function (response) {
+                    return response.json();
+                }).then(function (data) {
+                    console.log(data);
+
+                    if (data.winners && data.winners.length > 0) {
+                        let winner_data = "";
+                        for (let i = 0; i < data.winners.length; i++) {
+                            winner_data +=
+                                '<div class="alert alert-success mb-2" id="win_' + data.winners[i].email + '">'
+                                + '<h5>Winner ' + (i + 1) + '</h5>'
+                                + '<p><strong>Name:</strong> ' + data.winners[i].name + '</p>'
+                                + '<p><strong>Email:</strong> ' + data.winners[i].email + '</p>'
+                                + '<p><strong>Phone:</strong> ' + data.winners[i].phone + '</p>'
+                                + "</div>";
+                        }
+                        document.getElementById("winners").innerHTML = winner_data;
+                        document.getElementById("draw_done").innerHTML = "🎉 Draw Complete! 🎉";
+                        document.getElementById("draw_done").className = "alert alert-success";
+                        document.getElementById("draw_done").style.display = "block";
+                    } else {
+                        if(data && data.message){
+                            document.getElementById("draw_done").innerHTML = data.message;
+                        } else {
+                            document.getElementById("draw_done").innerHTML = "No participants available for draw";
+                        }
+                        document.getElementById("draw_done").className = "alert alert-warning";
+
+
+                        document.getElementById("draw_done").style.display = "block";
+                        console.log("no winners");
+                    }
+
+                })
+                .catch(function (err) {
+                    document.getElementById("draw_done").innerHTML = "Error occurred during draw: " + err.message;
+                    document.getElementById("draw_done").className = "alert alert-danger";
+                    document.getElementById("draw_done").style.display = "block";
+                    console.log('Fetch Error :-S', err);
+                });
+        }
+    </script>
+</head>
+
+<body style="padding: 30px; padding-top: 0;">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <div class="text-center">
+                    <div class="mb-4">
+                        <a href="/apply.html" class="btn btn-outline-success">📝 Apply to Raffle 📝</a>
+                    </div>
+                    <h1 class="mb-4">🎲 Raffle Draw 🎲</h1>
+                    
+                    <div class="card mb-4">
+                        <div class="card-body">
+                            <h3>Total Participants</h3>
+                            <div id="count" class="display-1 text-primary">0</div>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <button id="btndraw" class="btn btn-primary btn-lg" role="button">
+                            🎯 Draw Winners 🎯
+                        </button>
+                    </div>
+                    
+                    <div id="draw_done" class="alert alert-info" style="display: none;"></div>
+                    
+                    <div id="loader" class="mesh-loader">
+                        <div class="set-one">
+                            <div class="circle"></div>
+                            <div class="circle"></div>
+                        </div>
+                        <div class="set-two">
+                            <div class="circle"></div>
+                            <div class="circle"></div>
+                        </div>
+                    </div>
+                    
+                    <div id="winners" class="mt-4"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

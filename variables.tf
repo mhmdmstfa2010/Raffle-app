@@ -1,0 +1,20 @@
+
+variable "architectures" {}
+variable "runtime" {}
+variable "role_name" {}
+variable "role_description" {}
+variable "table_name" {}
+variable "table_class" {}
+variable "billing_mode" {}
+variable "hash_key" {}
+variable "domain_name" {}   
+variable "api_name" {}
+variable "apply_lambda_arn" {}
+variable "draw_lambda_arn" {}
+variable "count_lambda_arn" {}
+variable "alias_name" {}
+variable "raffle_bucket_path" {}
+variable "raffle_bucket_name" {}
+variable "website_apply_path" {}
+variable "website_draw_path" {}
+variable "website_bucket_name" {}  

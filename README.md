@@ -2,6 +2,13 @@
 
 A complete serverless raffle application built on AWS infrastructure, allowing users to apply for raffles and administrators to draw winners.
 
+This project is a part of "AWS90%" Course by "Ahmed Metwally" on Cloud Native Base Camp [https://cloudnativebasecamp.com/]
+
+## 🏗️ Architecture
+
+![Architecture Diagram](images/raffle-app.drawio.png)
+*Complete AWS serverless architecture for the raffle application*
+
 ## 🌟 Features
 
 - **📝 Apply to Raffle**: Users can submit their information through a web form
@@ -12,34 +19,6 @@ A complete serverless raffle application built on AWS infrastructure, allowing u
 - **📱 Responsive**: Mobile-friendly Bootstrap UI
 - **🔧 Serverless**: Fully serverless architecture with auto-scaling
 
-## 🏗️ Architecture
-
-```
-┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
-│   Route53 DNS   │    │   CloudFront    │    │   S3 Website    │
-│  jepreel710.link│───▶│     CDN         │───▶│ Static Hosting  │
-└─────────────────┘    └─────────────────┘    └─────────────────┘
-                                │
-                                ▼
-                       ┌─────────────────┐
-                       │  API Gateway    │
-                       │  HTTP API       │
-                       └─────────────────┘
-                                │
-                    ┌───────────┼───────────┐
-                    ▼           ▼           ▼
-            ┌─────────────┐ ┌─────────────┐ ┌─────────────┐
-            │   Lambda    │ │   Lambda    │ │   Lambda    │
-            │apply-raffle │ │count-raffle │ │ draw-raffle │
-            └─────────────┘ └─────────────┘ └─────────────┘
-                    │           │           │
-                    └───────────┼───────────┘
-                                ▼
-                       ┌─────────────────┐
-                       │   DynamoDB      │
-                       │ jepreel710_raffle│
-                       └─────────────────┘
-```
 
 ## 🛠️ Technology Stack
 

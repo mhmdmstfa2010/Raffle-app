@@ -1,0 +1,91 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36" version="28.2.1">
+  <diagram name="Page-1" id="fXPDtSqGiPADhOx6lrwi">
+    <mxGraphModel dx="1760" dy="799" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Opde5nDgQ1Sfk0rumBJZ-1" value="AWS Cloud" style="points=[[0,0],[0.25,0],[0.5,0],[0.75,0],[1,0],[1,0.25],[1,0.5],[1,0.75],[1,1],[0.75,1],[0.5,1],[0.25,1],[0,1],[0,0.75],[0,0.5],[0,0.25]];outlineConnect=0;gradientColor=none;html=1;whiteSpace=wrap;fontSize=12;fontStyle=0;container=1;pointerEvents=0;collapsible=0;recursiveResize=0;shape=mxgraph.aws4.group;grIcon=mxgraph.aws4.group_aws_cloud_alt;strokeColor=#232F3E;fillColor=none;verticalAlign=top;align=left;spacingLeft=30;fontColor=#232F3E;dashed=0;" vertex="1" parent="1">
+          <mxGeometry x="110" y="130" width="610" height="517" as="geometry" />
+        </mxCell>
+        <mxCell id="Opde5nDgQ1Sfk0rumBJZ-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="Opde5nDgQ1Sfk0rumBJZ-1" source="Opde5nDgQ1Sfk0rumBJZ-2" target="Opde5nDgQ1Sfk0rumBJZ-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Opde5nDgQ1Sfk0rumBJZ-2" value="Amazon S3" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;strokeColor=#ffffff;fillColor=#232F3E;dashed=0;verticalLabelPosition=middle;verticalAlign=bottom;align=center;html=1;whiteSpace=wrap;fontSize=10;fontStyle=1;spacing=3;shape=mxgraph.aws4.productIcon;prIcon=mxgraph.aws4.s3;" vertex="1" parent="Opde5nDgQ1Sfk0rumBJZ-1">
+          <mxGeometry x="472" y="130" width="80" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="Opde5nDgQ1Sfk0rumBJZ-6" value="Amazon API Gateway" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;strokeColor=#ffffff;fillColor=#232F3E;dashed=0;verticalLabelPosition=middle;verticalAlign=bottom;align=center;html=1;whiteSpace=wrap;fontSize=10;fontStyle=1;spacing=3;shape=mxgraph.aws4.productIcon;prIcon=mxgraph.aws4.api_gateway;" vertex="1" parent="Opde5nDgQ1Sfk0rumBJZ-1">
+          <mxGeometry x="472" y="302" width="80" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="Opde5nDgQ1Sfk0rumBJZ-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="Opde5nDgQ1Sfk0rumBJZ-1" source="Opde5nDgQ1Sfk0rumBJZ-10" target="Opde5nDgQ1Sfk0rumBJZ-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Opde5nDgQ1Sfk0rumBJZ-9" value="Amazon Route 53" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;strokeColor=#ffffff;fillColor=#232F3E;dashed=0;verticalLabelPosition=middle;verticalAlign=bottom;align=center;html=1;whiteSpace=wrap;fontSize=10;fontStyle=1;spacing=3;shape=mxgraph.aws4.productIcon;prIcon=mxgraph.aws4.route_53;" vertex="1" parent="Opde5nDgQ1Sfk0rumBJZ-1">
+          <mxGeometry x="-30" y="118" width="87" height="112" as="geometry" />
+        </mxCell>
+        <mxCell id="Opde5nDgQ1Sfk0rumBJZ-12" value="AWS Lambda" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;strokeColor=#ffffff;fillColor=#232F3E;dashed=0;verticalLabelPosition=middle;verticalAlign=bottom;align=center;html=1;whiteSpace=wrap;fontSize=10;fontStyle=1;spacing=3;shape=mxgraph.aws4.productIcon;prIcon=mxgraph.aws4.lambda;" vertex="1" parent="Opde5nDgQ1Sfk0rumBJZ-1">
+          <mxGeometry x="241" y="307" width="80" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="Opde5nDgQ1Sfk0rumBJZ-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="Opde5nDgQ1Sfk0rumBJZ-1" source="Opde5nDgQ1Sfk0rumBJZ-7" target="Opde5nDgQ1Sfk0rumBJZ-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Opde5nDgQ1Sfk0rumBJZ-7" value="Amazon Cloudfront" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;strokeColor=#ffffff;fillColor=#232F3E;dashed=0;verticalLabelPosition=middle;verticalAlign=bottom;align=center;html=1;whiteSpace=wrap;fontSize=10;fontStyle=1;spacing=3;shape=mxgraph.aws4.productIcon;prIcon=mxgraph.aws4.cloudfront;" vertex="1" parent="Opde5nDgQ1Sfk0rumBJZ-1">
+          <mxGeometry x="248" y="8" width="80" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="Opde5nDgQ1Sfk0rumBJZ-10" value="" style="outlineConnect=0;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;shape=mxgraph.aws3.certificate;fillColor=#5294CF;gradientColor=none;" vertex="1" parent="Opde5nDgQ1Sfk0rumBJZ-1">
+          <mxGeometry x="112" y="131.25" width="76" height="85.5" as="geometry" />
+        </mxCell>
+        <mxCell id="Opde5nDgQ1Sfk0rumBJZ-22" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="Opde5nDgQ1Sfk0rumBJZ-1" source="Opde5nDgQ1Sfk0rumBJZ-9" target="Opde5nDgQ1Sfk0rumBJZ-10">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="167" y="304" as="sourcePoint" />
+            <mxPoint x="256" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Opde5nDgQ1Sfk0rumBJZ-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="Opde5nDgQ1Sfk0rumBJZ-1" source="Opde5nDgQ1Sfk0rumBJZ-6" target="Opde5nDgQ1Sfk0rumBJZ-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Opde5nDgQ1Sfk0rumBJZ-3" value="Amazon DynamoDB" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;strokeColor=#ffffff;fillColor=#232F3E;dashed=0;verticalLabelPosition=middle;verticalAlign=bottom;align=center;html=1;whiteSpace=wrap;fontSize=10;fontStyle=1;spacing=3;shape=mxgraph.aws4.productIcon;prIcon=mxgraph.aws4.dynamodb;" vertex="1" parent="Opde5nDgQ1Sfk0rumBJZ-1">
+          <mxGeometry x="24" y="304" width="80" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="Opde5nDgQ1Sfk0rumBJZ-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="Opde5nDgQ1Sfk0rumBJZ-1" source="Opde5nDgQ1Sfk0rumBJZ-11" target="Opde5nDgQ1Sfk0rumBJZ-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Opde5nDgQ1Sfk0rumBJZ-28" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="Opde5nDgQ1Sfk0rumBJZ-1" source="Opde5nDgQ1Sfk0rumBJZ-11" target="Opde5nDgQ1Sfk0rumBJZ-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Opde5nDgQ1Sfk0rumBJZ-11" value="" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#DD344C;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.role;" vertex="1" parent="Opde5nDgQ1Sfk0rumBJZ-1">
+          <mxGeometry x="142" y="424" width="62" height="34.97" as="geometry" />
+        </mxCell>
+        <mxCell id="Opde5nDgQ1Sfk0rumBJZ-29" value="&lt;b&gt;IAM role&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="Opde5nDgQ1Sfk0rumBJZ-1">
+          <mxGeometry x="144" y="458.97" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Opde5nDgQ1Sfk0rumBJZ-8" value="Amazon CloudWatch" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;strokeColor=#ffffff;fillColor=#232F3E;dashed=0;verticalLabelPosition=middle;verticalAlign=bottom;align=center;html=1;whiteSpace=wrap;fontSize=10;fontStyle=1;spacing=3;shape=mxgraph.aws4.productIcon;prIcon=mxgraph.aws4.cloudwatch;" vertex="1" parent="Opde5nDgQ1Sfk0rumBJZ-1">
+          <mxGeometry x="361" y="416" width="80" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="Opde5nDgQ1Sfk0rumBJZ-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.875;entryY=0.53;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="Opde5nDgQ1Sfk0rumBJZ-1" source="Opde5nDgQ1Sfk0rumBJZ-8" target="Opde5nDgQ1Sfk0rumBJZ-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Opde5nDgQ1Sfk0rumBJZ-13" value="" style="image;aspect=fixed;perimeter=ellipsePerimeter;html=1;align=center;shadow=0;dashed=0;spacingTop=3;image=img/lib/active_directory/internet_cloud.svg;" vertex="1" parent="1">
+          <mxGeometry x="-2" y="290" width="50" height="31.5" as="geometry" />
+        </mxCell>
+        <mxCell id="Opde5nDgQ1Sfk0rumBJZ-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Opde5nDgQ1Sfk0rumBJZ-14" target="Opde5nDgQ1Sfk0rumBJZ-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Opde5nDgQ1Sfk0rumBJZ-14" value="" style="sketch=0;outlineConnect=0;fontColor=#232F3E;gradientColor=none;fillColor=#232F3D;strokeColor=none;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;pointerEvents=1;shape=mxgraph.aws4.user;" vertex="1" parent="1">
+          <mxGeometry x="-113" y="162" width="78" height="78" as="geometry" />
+        </mxCell>
+        <mxCell id="Opde5nDgQ1Sfk0rumBJZ-16" value="End User" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=13;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="-104" y="236" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Opde5nDgQ1Sfk0rumBJZ-18" value="&lt;b&gt;Internet&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-7" y="311" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Opde5nDgQ1Sfk0rumBJZ-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0.05;entryY=0.427;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="Opde5nDgQ1Sfk0rumBJZ-13" target="Opde5nDgQ1Sfk0rumBJZ-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Opde5nDgQ1Sfk0rumBJZ-20" value="&lt;b&gt;HTTPS&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="27" y="273" width="60" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
